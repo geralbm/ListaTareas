@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+/* Estilos Page */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:  "Poppins", sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 0;
+    background: url('/imagenes/fondoPage.jpg') no-repeat center center/ cover;
+}
+
+.contenedor {
+    width: 700px;
+    min-height: 500px;
+    background-color: rgb(207, 198, 187);
+    padding: 40px;
+    border: 5px solid rgba(116, 110, 110, 0.418);
+    border-radius: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1{
+    font-size: 50px;
+    color: rgb(83, 57, 88);
+    font-weight: bold;
+}
+
+input {
+    width: 80%;
+    height: 50px;
+    font-size:25px;
+    margin: 20px;
+    padding: 10px;
+    border: 4px solid #7a6a6a;
+    border-radius: 10px;
+}
+
+button{
+    width: 150px;
+    height: 60px;
+    padding: 10px;
+    color: white;
+    background-color:rgb(83, 57, 88); 
+    font-size: 20px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    user-select: none;
+}
+/* Lista de Tareas */
+#listaTareas {
+    width: 80%;
+    margin-top: 20px;
+}
+
+/* Tareas */
+.tarea{
+    width: 100%;
+    min-width: 70px;
+    font-size: 25px;
+    padding: 10px;
+    margin-top: 10px;
+    color: white;
+    background-color:rgb(83, 57, 88);  
+    border: 2px solid #7a6a6a;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+}
+
+/* Tarea completada */
+.tarea .completada{
+    text-decoration: line-through;
+    background-color: black;
+    border: none;
+}
+
+.tarea p {
+    max-width: 350px;
+}
+
+/*Iconos */
+i {
+    margin: 5px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.iconoCompletar{
+    color: rgb(0, 255, 0);
+}
+
+.iconoEliminar{
+    color: white;
+}
+
+.iconoCompletar:hover,
+.iconoEliminar:hover{
+    background-color: rgba(255, 255, 255, 0.523);
+}
