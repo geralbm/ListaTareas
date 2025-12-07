@@ -28,6 +28,10 @@ function agregarTarea (){
         iconos.append (completar, eliminar);
 
         //Agregar tarea a la lista
-        
+        listaTareas.appendChild(tareaNueva);
+    } else {
+        alert ('Debe ingresar una tarea.')
     }
 }
+
+boton.addEventListener('click', agregarTarea);
